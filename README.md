@@ -1,16 +1,18 @@
-## Hi there 👋
+### Hi there 👋, I'm Pavidu Samararathna
 
-<!--
-**pavidu-samararathna/pavidu-samararathna** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a second-year Information and Communication Technology (BICT) undergraduate at the University of Vavuniya, Sri Lanka. I have a strong passion for **Software Engineering**, problem-solving, and interactive media development. 
 
-Here are some ideas to get you started:
+I enjoy building complex systems from scratch and continuously expanding my technical skill set.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🔭 What I'm currently working on:
+* Deepening my knowledge in **Data Structures**, Algorithms, and Advanced Computer Programming.
+* Independently developing *Fallen Dawn*, a 3D interactive project using **Unreal Engine 5.1**, to practically apply Object-Oriented Programming (OOP) and architect complex AI logic.
+
+#### 🛠️ Tech Stack & Tools:
+* **Languages:** C++, Java, C#, C, JavaScript
+* **Core Concepts:** Object-Oriented Programming (OOP), Data Structures, Software Architecture
+* **Tools & Databases:** Unreal Engine 5, MySQL, HTML/CSS
+* **Design:** Figma, Canva
+
+#### 📫 Let's Connect:
+* **LinkedIn:** [www.linkedin.com/in/pavidu-samararathna]
